@@ -1,0 +1,33 @@
+{
+ "n": 3638,
+ "name": "Forests & Woodland Trails Elevation & Effort Estimator",
+ "function": "estimates effort for forest trails with a Naismith-style model: time, climb per km, effort score and energy",
+ "palette": "#4ade80",
+ "layout": "bench",
+ "port": 36380,
+ "defaults": [
+  14.0,
+  420.0,
+  336,
+  8.0
+ ],
+ "result": [
+  3.69,
+  30.0,
+  23.0,
+  1348.2
+ ],
+ "inputs": [
+  "Distance (km, your number)",
+  "Total ascent (m)",
+  "Total descent (m)",
+  "Pack / load (kg)"
+ ],
+ "outputs": [
+  "Naismith-style time (hours)",
+  "Climb per km (m/km)",
+  "Effort score",
+  "Energy estimate (kcal)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 10 L88 52 H70 L96 86 H24 L50 52 H32Z\" fill=\"#4ade80\"/><path d=\"M60 86 V108\" stroke=\"#4ade80\" stroke-width=\"9\"/></svg>"
+}
