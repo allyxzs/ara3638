@@ -1,0 +1,10 @@
+name: ara3638
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Forests & Woodland Trails Elevation & Effort Estimator — estimates effort for forest trails with a Naismith-style model: time, climb per km, effort score and energy (ARA 3638, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3638:
+    main: src/main.cr
